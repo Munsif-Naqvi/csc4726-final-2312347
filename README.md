@@ -28,6 +28,7 @@ sudo ./backup.sh sales347
 The following jobs run every night at 2:30 AM:
 
 30 2 * * * /home/syed/csc4726-final-2312347/backup.sh sales347
+
 30 2 * * * /home/syed/csc4726-final-2312347/backup.sh hr347
 
 ## Real-World Improvements
