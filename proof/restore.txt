@@ -1,0 +1,5 @@
+total 0
+total 4
+-rw-rw-r-- 1 ali347 sales347 33 Dec 31 21:40 target.txt
+sales target 100
+currently at 36

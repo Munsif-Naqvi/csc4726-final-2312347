@@ -1,0 +1,7 @@
+uid=1010(sara347) gid=1016(sara347) groups=1016(sara347),1013(sales347)
+uid=1011(omar347) gid=1017(omar347) groups=1017(omar347),1014(hr347)
+uid=1009(ali347) gid=1015(ali347) groups=1015(ali347),1013(sales347)
+uid=1012(zara347) gid=1018(zara347) groups=1018(zara347),1014(hr347)
+drwxrwx--- 2 root root     4096 Dec 31 21:07 /srv/backups/
+drwxrws--- 2 root hr347    4096 Dec 31 21:07 /srv/hr347/
+drwxrws--- 2 root sales347 4096 Dec 31 21:07 /srv/sales347/
